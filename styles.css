@@ -1,0 +1,98 @@
+:root {
+  --primary: #161177;
+  --dark: #360420;
+  --light: #dee1e4;
+}
+
+body {
+  background: var(--light);
+  color: #2a0535;
+  font-family: Inter, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+.navbar-brand {
+  letter-spacing: 1px;
+}
+
+.hero {
+  min-height: 85vh;
+  background: linear-gradient(180deg, rgba(28, 32, 226, 0.9), rgba(15, 23, 42, 0.7)), url('https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=1500&q=80') center/cover no-repeat;
+  position: relative;
+  overflow: hidden;
+}
+
+.hero::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(15, 23, 42, 0.35);
+}
+
+.hero .container,
+.hero .row {
+  position: relative;
+  z-index: 1;
+}
+
+.hero-info-cards .card {
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.hero-info-cards .card:hover {
+  transform: translateY(-5px);
+}
+
+.sidebar-bg {
+  background: #051947;
+}
+
+.offcanvas .offcanvas-header {
+  border-color: rgba(255, 255, 255, 0.144);
+}
+
+.offcanvas .list-group-item {
+  color: rgba(255,255,255,0.9);
+  border: none;
+}
+
+.offcanvas .list-group-item:hover {
+  background: rgba(255,255,255,0.08);
+}
+
+.service-card {
+  background: #ffffff;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.service-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 20px 40px rgba(15, 23, 42, 0.12);
+}
+
+.feature-banner {
+  background: linear-gradient(120deg, rgba(79, 70, 229, 0.95), rgba(14, 165, 233, 0.95));
+  padding: 3rem 2rem;
+}
+
+.footer-link {
+  opacity: 0.85;
+}
+
+.footer-link:hover {
+  opacity: 1;
+  text-decoration: none;
+}
+
+.login-page {
+  background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
+}
+
+.bg-login {
+  background: url('https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=900&q=80') center/cover no-repeat;
+}
+
+@media (max-width: 991px) {
+  .hero {
+    min-height: 70vh;
+  }
+}

@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Bestest Responsive Website</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-..." crossorigin="anonymous">
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top shadow-sm">
+      <div class="container-fluid">
+        <button class="btn btn-dark me-2 d-lg-none" type="button" data-bs-toggle="offcanvas" data-bs-target="#sidebar" aria-controls="sidebar">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <a class="navbar-brand fw-bold" href="#home">Bestest</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarContent" aria-controls="navbarContent" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarContent">
+          <ul class="navbar-nav ms-auto mb-2 mb-lg-0 align-items-lg-center">
+            <li class="nav-item"><a class="nav-link active" href="#home">Home</a></li>
+            <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+            <li class="nav-item"><a class="nav-link" href="#services">Services</a></li>
+            <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+            <li class="nav-item"><a class="btn btn-primary nav-link px-4 text-white ms-lg-3" href="login.html">Login</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <div class="offcanvas offcanvas-start sidebar-bg" tabindex="-1" id="sidebar" aria-labelledby="sidebarLabel">
+      <div class="offcanvas-header border-bottom">
+        <div>
+          <h5 class="offcanvas-title text-white" id="sidebarLabel">Account Menu</h5>
+          <p class="small text-white-50 mb-0">Quick links for your dashboard</p>
+        </div>
+        <button type="button" class="btn-close btn-close-white" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+      </div>
+      <div class="offcanvas-body px-3 py-4">
+        <div class="list-group list-group-flush">
+          <a href="#home" class="list-group-item list-group-item-action bg-transparent text-white">Home</a>
+          <a href="#about" class="list-group-item list-group-item-action bg-transparent text-white">About</a>
+          <a href="#services" class="list-group-item list-group-item-action bg-transparent text-white">Services</a>
+          <a href="#contact" class="list-group-item list-group-item-action bg-transparent text-white">Contact</a>
+          <a href="login.html" class="list-group-item list-group-item-action bg-transparent text-white">Login</a>
+          <hr class="text-white-10">
+          <a href="#" class="list-group-item list-group-item-action bg-transparent text-white">Settings</a>
+          <a href="#" class="list-group-item list-group-item-action bg-transparent text-white">Profile</a>
+          <a href="#" class="list-group-item list-group-item-action bg-transparent text-white">Logout</a>
+        </div>
+      </div>
+    </div>
+
+    <header id="home" class="hero d-flex align-items-center text-white">
+      <div class="container py-5">
+        <div class="row align-items-center gy-4">
+          <div class="col-lg-6">
+            <span class="badge bg-primary rounded-pill px-3 py-2 mb-3">Modern Interface</span>
+            <h1 class="display-5 fw-bold">Attractive responsive website with sidebar and login</h1>
+            <p class="lead text-white-75">A polished homepage built with Bootstrap 5, complete with responsive navigation, sidebar controls, and a dedicated login page.</p>
+            <div class="mt-4 d-flex flex-column flex-sm-row gap-3">
+              <a href="#services" class="btn btn-lg btn-primary">View Services</a>
+              <a href="login.html" class="btn btn-lg btn-outline-light">Login</a>
+            </div>
+          </div>
+          <div class="col-lg-6">
+            <div class="d-grid gap-3 hero-info-cards">
+              <div class="card shadow-sm rounded-4 border-0 p-4">
+                <h5>Responsive layout</h5>
+                <p class="mb-0 text-muted">Looks great on desktop, tablet, and mobile.</p>
+              </div>
+              <div class="card shadow-sm rounded-4 border-0 p-4">
+                <h5>Sidebar menu</h5>
+                <p class="mb-0 text-muted">Toggle settings, profile, and logout with one click.</p>
+              </div>
+              <div class="card shadow-sm rounded-4 border-0 p-4">
+                <h5>Login integrated</h5>
+                <p class="mb-0 text-muted">Easy access from the navbar and sidebar.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <main class="container py-5">
+      <section id="about" class="mb-5">
+        <div class="row align-items-center gx-5 gy-4">
+          <div class="col-lg-6">
+            <div class="rounded-4 shadow-lg overflow-hidden">
+              <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=1200&q=80" alt="Team work" class="img-fluid">
+            </div>
+          </div>
+          <div class="col-lg-6">
+            <h2>Clean design, strong structure</h2>
+            <p class="text-muted">The homepage is designed to feel like a real website, with a clear heading, action buttons, and a modern sidebar menu for mobile users.</p>
+            <div class="row gy-3 mt-4">
+              <div class="col-sm-6">
+                <div class="p-4 rounded-4 bg-white shadow-sm">
+                  <h6>Fast access</h6>
+                  <p class="small text-muted mb-0">Open the sidebar or use the navbar links.</p>
+                </div>
+              </div>
+              <div class="col-sm-6">
+                <div class="p-4 rounded-4 bg-white shadow-sm">
+                  <h6>Polished look</h6>
+                  <p class="small text-muted mb-0">A premium feel with smooth spacing and icons.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="services" class="mb-5">
+        <div class="text-center mb-5">
+          <span class="badge bg-primary rounded-pill px-3 py-2">What We Do</span>
+          <h2 class="mt-3">Designed for real users</h2>
+          <p class="text-muted mx-auto" style="max-width: 680px;">Full responsive support, a login-ready header, and a sidebar with user actions like settings and logout.</p>
+        </div>
+        <div class="row g-4">
+          <div class="col-md-6 col-xl-4">
+            <div class="card h-100 border-0 shadow-sm service-card p-4">
+              <h5>Responsive pages</h5>
+              <p class="text-muted mb-0">Every section adapts smoothly across screen sizes.</p>
+            </div>
+          </div>
+          <div class="col-md-6 col-xl-4">
+            <div class="card h-100 border-0 shadow-sm service-card p-4">
+              <h5>Navigation</h5>
+              <p class="text-muted mb-0">Hamburger and navbar controls make browsing easy.</p>
+            </div>
+          </div>
+          <div class="col-md-6 col-xl-4">
+            <div class="card h-100 border-0 shadow-sm service-card p-4">
+              <h5>Login page</h5>
+              <p class="text-muted mb-0">A dedicated login screen with a polished form layout.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="contact" class="mt-5">
+        <div class="row gy-4">
+          <div class="col-lg-6">
+            <h2>Contact us</h2>
+            <p class="text-muted">Want help building a website like this? Reach out and we'll help you launch faster.</p>
+            <ul class="list-unstyled">
+              <li class="mb-2"><strong>Email:</strong> hello@bestestweb.com</li>
+              <li class="mb-2"><strong>Phone:</strong> +1 (555) 123-4567</li>
+              <li><strong>Location:</strong> Anywhere, worldwide</li>
+            </ul>
+          </div>
+          <div class="col-lg-6">
+            <form class="p-4 rounded-4 shadow-sm bg-white">
+              <div class="mb-3">
+                <label for="contactName" class="form-label">Name</label>
+                <input type="text" class="form-control" id="contactName" placeholder="Your name">
+              </div>
+              <div class="mb-3">
+                <label for="contactEmail" class="form-label">Email</label>
+                <input type="email" class="form-control" id="contactEmail" placeholder="name@example.com">
+              </div>
+              <div class="mb-3">
+                <label for="contactMessage" class="form-label">Message</label>
+                <textarea class="form-control" id="contactMessage" rows="4" placeholder="Tell us what you need"></textarea>
+              </div>
+              <button type="submit" class="btn btn-primary w-100">Send Message</button>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer bg-dark text-white py-4">
+      <div class="container">
+        <div class="row align-items-center gy-3">
+        <div class="col-md-6 text-md-end">
+            <a href="#home" class="text-white me-3 footer-link">Home</a>
+            <a href="#services" class="text-white me-3 footer-link">Services</a>
+            <a href="login.html" class="text-white footer-link">Login</a>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-..." crossorigin="anonymous"></script>
+    <script src="script.js"></script>
+  </body>
+</html>
